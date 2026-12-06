@@ -1,0 +1,14 @@
+{
+  "name": "btq-pqc-migrate",
+  "description": "Inventory quantum-vulnerable public-key cryptography and plan a migration that uses vetted libraries.",
+  "owner": {
+    "name": "BTQ Technologies Corp."
+  },
+  "plugins": [
+    {
+      "name": "btq-pqc-migrate",
+      "source": ".",
+      "description": "Inventory quantum-vulnerable public-key cryptography and plan a migration that uses vetted libraries. Informational only. Not a certification."
+    }
+  ]
+}

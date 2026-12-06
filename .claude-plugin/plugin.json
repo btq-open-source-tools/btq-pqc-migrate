@@ -1,0 +1,8 @@
+{
+  "name": "btq-pqc-migrate",
+  "version": "0.1.0",
+  "description": "Inventory quantum-vulnerable public-key cryptography and plan a migration that uses vetted libraries. Informational only. Not a certification.",
+  "author": {
+    "name": "BTQ Technologies Corp."
+  }
+}

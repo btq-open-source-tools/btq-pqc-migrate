@@ -1,0 +1,5 @@
+jdk.tls.namedGroups=secp256r1, x25519  # btq-expect: javasec.groups
+jdk.tls.disabledAlgorithms=SSLv3, TLSv1, TLSv1.1, TLSv1.3  # btq-expect: javasec.protocols
+jdk.tls.namedGroups=X25519MLKEM768, x25519, secp256r1
+jdk.tls.disabledAlgorithms=SSLv3, RC4
+# jdk.tls.namedGroups=secp256r1

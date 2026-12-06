@@ -1,0 +1,2 @@
+Groups = X25519:secp256r1  # btq-expect: openssl.groups
+Curves = X25519MLKEM768:X25519

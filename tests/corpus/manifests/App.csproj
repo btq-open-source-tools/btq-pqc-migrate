@@ -1,0 +1,1 @@
+<PackageReference Include="BouncyCastle" Version="2.0.0" />  <!-- btq-expect: dep.dotnet -->
